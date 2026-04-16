@@ -1,0 +1,11 @@
+data/
+*.parquet
+*.duckdb
+*.db
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.egg-info/
+.venv/
+dist/
+.DS_Store

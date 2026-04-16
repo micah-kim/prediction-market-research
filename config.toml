@@ -1,0 +1,13 @@
+[collector]
+data_dir = "data/trades"
+state_file = "data/state/cursor.json"
+rate_limit = 15.0
+page_size = 1000
+batch_write_size = 5000
+poll_interval = 5  # seconds between polls
+
+[api]
+base_url = "https://data-api.polymarket.com"
+
+[analysis]
+duckdb_path = ":memory:"
